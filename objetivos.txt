@@ -1,1 +1,3 @@
 Objetivo 1: Aprender a manejar correctamente Git y GitHub
+
+Objetivo 2: Mejorar mis conocimientos en desarrollo Full Stack
